@@ -1,0 +1,8 @@
+A Program to show how to configure and work with Server Sent Events(SSE) in spring boot:
+Programs:
+* SpringBootSSEApplication10Application.java
+* AppCotroller.java
+* ServerSentEventController.java
+Notes:
+
+Output:

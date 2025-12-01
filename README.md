@@ -1,0 +1,1 @@
+A Program to show how to configure and work with Server Sent Events(SSE) in spring boot:
